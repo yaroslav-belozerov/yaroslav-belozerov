@@ -1,4 +1,7 @@
-hello everyone i'm **iaroslav** or *tarakoshka*   
-this github exists as public archive of my doings  
-i am currently using [forgejo - see me there](https://fj.tarakoshka.tech/tarakoshka)  
-or rather look at [my personal website](https://tarakoshka.tech/)  
+# hey everyone! 
+
+`🗣️` my name is **iaroslav** or *tarakoshka*  
+
+`🪞` this github is a mirror of my [**forgejo** - see me there](https://fj.tarakoshka.tech/tarakoshka)  
+
+`🔗` [*or go to my personal website*](https://tarakoshka.tech/)

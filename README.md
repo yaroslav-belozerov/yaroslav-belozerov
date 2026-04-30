@@ -2,6 +2,7 @@
 
 `🗣️` my name is **iaroslav** or *tarakoshka*  
 
-`🪞` this github is a mirror of my [**forgejo** - see me there](https://fj.tarakoshka.tech/tarakoshka)  
+`⛔` as of now, i have moved away from github to [**codeberg**](https://codeberg.org/tarakoshka) for social coding  
+this account will not contain any of my new contributions 
 
-`🔗` [*or go to my personal website*](https://tarakoshka.tech/)
+`🔗` [*or see my personal website*](https://tarakoshka.tech/)
